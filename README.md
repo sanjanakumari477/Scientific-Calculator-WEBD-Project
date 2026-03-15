@@ -51,6 +51,7 @@ calculator-project/
 
 ```
 git clone https://github.com/your-username/calculator-project.git
+https://sanjanakumari477.github.io/Scientific-Calculator-WEBD-Project/
 ```
 
 2. Open the project folder.
